@@ -2,11 +2,12 @@ const views = ["dashboard","practice","mock","progress"];
 const labels = {dashboard:"Dashboard",practice:"Practice",mock:"Mock tests",progress:"My progress"};
 const sidebar = document.getElementById("sidebar");
 const crumb = document.getElementById("crumb");
-function showView(id){
+function showView(id, updateHash = true){
   if(!views.includes(id)) return;
   document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===id));
   document.querySelectorAll(".nav-item").forEach(b=>b.classList.toggle("active",b.dataset.view===id));
   crumb.textContent=labels[id];
+  if(updateHash && location.hash !== "#"+id) location.hash=id;
   sidebar.classList.remove("open");
   window.scrollTo({top:0,behavior:"smooth"});
 }
@@ -42,3 +43,13 @@ document.getElementById("menuBtn").addEventListener("click",()=>sidebar.classLis
 const today=document.getElementById("today");
 today.textContent=new Intl.DateTimeFormat(undefined,{weekday:"short",month:"short",day:"numeric"}).format(new Date());
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
+
+function syncView(){
+  const id=location.hash.slice(1);
+  showView(views.includes(id)?id:"dashboard",false);
+}
+window.addEventListener("hashchange",syncView);
+syncView();
+document.querySelector(".profile-mini").addEventListener("click",()=>openModal("Guest profile","You are browsing as a guest. Google sign-in and personal profiles will be added in the next version."));
+document.querySelector(".icon-button").addEventListener("click",()=>openModal("Notifications","No notifications in this preview."));
+document.querySelector(".more-btn").addEventListener("click",()=>{showView("practice");setFilter("All");});

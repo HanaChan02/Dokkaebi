@@ -8,12 +8,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#" aria-label="FluentPath home">
+      <a class="brand" href="#dashboard" aria-label="FluentPath home">
         <span class="brand-mark"><span></span><span></span><span></span></span>
         <span>fluent<span class="brand-light">path</span></span>
       </a>
@@ -32,7 +32,7 @@
       </div>
       <div class="sidebar-bottom">
         <div class="help-card"><div class="help-icon">✦</div><strong>Need a study plan?</strong><p>Build a routine that works for you.</p><button id="planBtn">Explore tips <span>→</span></button></div>
-        <button class="profile-mini"><span class="avatar">IS</span><span class="profile-name"><strong>Guest learner</strong><small>Free account</small></span><span class="dots">•••</span></button>
+        <button class="profile-mini"><span class="avatar">G</span><span class="profile-name"><strong>Guest learner</strong><small>Guest mode</small></span><span class="dots">•••</span></button>
       </div>
     </aside>
 
@@ -40,7 +40,7 @@
       <header class="topbar">
         <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
         <div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Dashboard</strong></div>
-        <div class="top-actions"><button class="icon-button" title="Notifications">♧<i></i></button><span class="top-divider"></span><span class="avatar top-avatar">IS</span></div>
+        <div class="top-actions"><button class="icon-button" title="Notifications">♧<i></i></button><span class="top-divider"></span><span class="avatar top-avatar">G</span></div>
       </header>
 
       <section class="view active" id="dashboard">
@@ -52,7 +52,7 @@
           <div class="hero-content"><span class="hero-kicker">PICK UP WHERE YOU LEFT OFF</span><h2>Your next score<br>starts <span>right here.</span></h2><p>Build confidence with focused practice and realistic mock tests.</p><button class="primary-btn" data-go="practice">Continue practicing <span>→</span></button></div>
           <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-card card-back"><span class="mini-line"></span><span class="mini-line short"></span><span class="mini-chart"><i></i><i></i><i></i><i></i><i></i></span></div><div class="art-card card-front"><span class="art-check">✓</span><strong>You're improving</strong><small>One step at a time</small><div class="art-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="art-spark">✦</div><div class="art-dot"></div></div>
         </div>
-        <div class="section-heading"><div><h2>Your learning overview</h2><p>Keep an eye on your preparation.</p></div><button class="text-btn" data-go="progress">View progress <span>→</span></button></div>
+        <div class="section-heading"><div><h2>Your learning overview</h2><p>Sample statistics for this frontend preview.</p></div><button class="text-btn" data-go="progress">View progress <span>→</span></button></div>
         <div class="stats-grid">
           <article class="stat-card"><div class="stat-top"><span class="stat-icon purple">◷</span><span class="stat-caption">THIS WEEK</span></div><div class="stat-value">3.0 <small>hrs</small></div><div class="stat-foot"><span class="positive">↑ 20%</span> <span>vs. last week</span></div><div class="tiny-bars"><i style="height:35%"></i><i style="height:58%"></i><i style="height:43%"></i><i style="height:75%"></i><i style="height:53%"></i><i style="height:88%"></i><i style="height:65%"></i></div></article>
           <article class="stat-card"><div class="stat-top"><span class="stat-icon mint">✓</span><span class="stat-caption">COMPLETED</span></div><div class="stat-value">12 <small>tasks</small></div><div class="stat-foot"><span class="muted">Practice activities</span></div><div class="stat-bottom-line"><span style="width:72%"></span></div></article>
@@ -61,10 +61,10 @@
         </div>
         <div class="bottom-grid">
           <div class="panel skills-panel"><div class="panel-heading"><div><h2>Practice by skill</h2><p>Choose a skill to focus on today.</p></div><button class="more-btn" aria-label="More options">•••</button></div><div class="skill-list">
-            <button class="skill-row" data-skill="Speaking"><span class="skill-symbol speaking">◖</span><span class="skill-info"><strong>Speaking</strong><small>Fluency & pronunciation</small></span><span class="skill-count">6 tasks</span><span class="row-arrow">↗</span></button>
-            <button class="skill-row" data-skill="Writing"><span class="skill-symbol writing">✎</span><span class="skill-info"><strong>Writing</strong><small>Structure & vocabulary</small></span><span class="skill-count">4 tasks</span><span class="row-arrow">↗</span></button>
-            <button class="skill-row" data-skill="Reading"><span class="skill-symbol reading">▤</span><span class="skill-info"><strong>Reading</strong><small>Comprehension & speed</small></span><span class="skill-count">8 tasks</span><span class="row-arrow">↗</span></button>
-            <button class="skill-row" data-skill="Listening"><span class="skill-symbol listening">♫</span><span class="skill-info"><strong>Listening</strong><small>Focus & understanding</small></span><span class="skill-count">5 tasks</span><span class="row-arrow">↗</span></button>
+            <button class="skill-row" data-skill="Speaking"><span class="skill-symbol speaking">◖</span><span class="skill-info"><strong>Speaking</strong><small>Fluency & pronunciation</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
+            <button class="skill-row" data-skill="Writing"><span class="skill-symbol writing">✎</span><span class="skill-info"><strong>Writing</strong><small>Structure & vocabulary</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
+            <button class="skill-row" data-skill="Reading"><span class="skill-symbol reading">▤</span><span class="skill-info"><strong>Reading</strong><small>Comprehension & speed</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
+            <button class="skill-row" data-skill="Listening"><span class="skill-symbol listening">♫</span><span class="skill-info"><strong>Listening</strong><small>Focus & understanding</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
           </div></div>
           <div class="panel activity-panel"><div class="panel-heading"><div><h2>Quick start</h2><p>Jump into a focused session.</p></div></div><button class="quick-card" data-go="practice"><span class="quick-icon violet">✦</span><span><strong>Daily practice</strong><small>10–15 min · Mixed skills</small></span><span class="quick-arrow">→</span></button><button class="quick-card" data-go="mock"><span class="quick-icon peach">▤</span><span><strong>Full mock test</strong><small>Exam-style experience</small></span><span class="quick-arrow">→</span></button><div class="quote-box"><span>“</span><p>Consistency is more important than perfection.</p><small>YOUR DAILY REMINDER</small></div></div>
         </div>
@@ -73,7 +73,7 @@
 
       <section class="view" id="practice">
         <div class="page-heading"><div class="eyebrow">BUILD YOUR SKILLS</div><h1>Practice <em>your way.</em></h1><p class="subheading">Choose a skill and work through focused activities at your own pace.</p></div>
-        <div class="filter-row"><button class="filter active" data-filter="All">All skills <span>23</span></button><button class="filter" data-filter="Speaking">Speaking</button><button class="filter" data-filter="Writing">Writing</button><button class="filter" data-filter="Reading">Reading</button><button class="filter" data-filter="Listening">Listening</button></div>
+        <div class="filter-row"><button class="filter active" data-filter="All">All skills <span>8</span></button><button class="filter" data-filter="Speaking">Speaking</button><button class="filter" data-filter="Writing">Writing</button><button class="filter" data-filter="Reading">Reading</button><button class="filter" data-filter="Listening">Listening</button></div>
         <div class="practice-grid" id="practiceGrid">
           <article class="practice-card" data-category="Speaking"><div class="practice-card-top"><span class="skill-symbol speaking">◖</span><span class="level">BEGINNER</span></div><h3>Read Aloud</h3><p>Read a passage clearly and practice your pronunciation and fluency.</p><div class="card-meta"><span>◷ 5–8 min</span><span>Speaking</span></div><button class="outline-btn start-task" data-task="Read Aloud">Start practice <span>→</span></button></article>
           <article class="practice-card" data-category="Speaking"><div class="practice-card-top"><span class="skill-symbol speaking">◖</span><span class="level intermediate">INTERMEDIATE</span></div><h3>Describe Image</h3><p>Organize key details into a clear, coherent spoken response.</p><div class="card-meta"><span>◷ 5–10 min</span><span>Speaking</span></div><button class="outline-btn start-task" data-task="Describe Image">Start practice <span>→</span></button></article>
@@ -102,6 +102,6 @@
   </div>
   <div class="toast" id="toast" role="status"></div>
   <div class="modal-backdrop" id="modal" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><span class="modal-symbol">✦</span><h2 id="modalTitle">Coming up next</h2><p id="modalText">This part of the practice experience is ready for content and scoring to be connected.</p><button class="primary-btn" id="modalOkay">Got it</button></div></div>
-  <script src="app.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>
