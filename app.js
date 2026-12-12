@@ -54,8 +54,8 @@ document.querySelector(".profile-mini").addEventListener("click",()=>openModal("
 document.querySelector(".icon-button").addEventListener("click",()=>openModal("Notifications","No notifications in this preview."));
 document.querySelector(".more-btn").addEventListener("click",()=>{showView("practice");setFilter("All");});
 const palettes = {lavender:['Lavender Dream','#7959d5','#b9a6f0'],ocean:['Ocean Mist','#287bc4','#8acde9'],matcha:['Matcha Garden','#527b49','#b6c99a'],peach:['Peach Blossom','#c66c57','#f3b5a0']};
-function readPref(key,fallback){try{return localStorage.getItem('fluent-'+key)||fallback}catch{return fallback}}
-function savePref(key,value){try{localStorage.setItem('fluent-'+key,value)}catch{}}
+function readPref(key,fallback){try{return window.dokkaebiStore.get(key)||fallback}catch{return fallback}}
+function savePref(key,value){try{window.dokkaebiStore.set(key,value)}catch{}}
 let palette=readPref('palette','lavender'), mode=readPref('mode','light');
 if(!Object.hasOwn(palettes,palette))palette='lavender';if(!['light','dark'].includes(mode))mode='light';
 const themes=document.getElementById('themes');

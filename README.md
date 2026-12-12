@@ -81,3 +81,6 @@ Made for curious learners, one challenge at a time.
 [Start your journey →](https://hanachan02.github.io/Dokkaebi/)
 
 </div>
+
+## V7 authentication beta
+Google and email sign-in, profile editing and per-account cloud preferences, goals, activity and notes. Serve via HTTPS or localhost, not file://. Cloud data loads on sign-in/reload; concurrent edits to the same field are last-write-wins. Guest import is explicit and replaces matching cloud fields. Live Firebase and multi-account testing are required before public release.

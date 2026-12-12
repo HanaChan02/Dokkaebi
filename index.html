@@ -10,8 +10,10 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 <link rel="stylesheet" href="./branding.css">
+<link rel="stylesheet" href="./account.css">
 </head>
-<body>
+<body class="account-loading">
+<div id="accountBoot" role="status">Connecting to Dokkaebi…</div>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
       <a class="brand" href="#dashboard" aria-label="Dokkaebi home">
@@ -103,6 +105,5 @@
   </div>
   <div class="toast" id="toast" role="status"></div>
   <div class="modal-backdrop" id="modal" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><span class="modal-symbol">✦</span><h2 id="modalTitle">Coming up next</h2><p id="modalText">This part of the practice experience is ready for content and scoring to be connected.</p><button class="primary-btn" id="modalOkay">Got it</button></div></div>
-  <div id="themeDock"><div id="themePopup" hidden><div class="panel"><h2>Appearance</h2><div class="mode-picker"><button class="outline-btn" data-mode="light">☀ Light</button><button class="outline-btn" data-mode="dark">☾ Dark</button></div><div id="themes" class="theme-grid"></div></div></div><button id="themeFab" aria-label="Change theme" aria-expanded="false" aria-controls="themePopup"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 1.4-3.4 1.5 1.5 0 0 1 1.1-2.6H18a3 3 0 0 0 3-3c0-5-4-9-9-9Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/><circle cx="18" cy="11" r="1"/></svg></button></div><script src="./app.js"></script><script src="./upgrade.js"></script>
-<script src="./workspace.js"></script><script src="./branding.js"></script></body>
+  <div id="themeDock"><div id="themePopup" hidden><div class="panel"><h2>Appearance</h2><div class="mode-picker"><button class="outline-btn" data-mode="light">☀ Light</button><button class="outline-btn" data-mode="dark">☾ Dark</button></div><div id="themes" class="theme-grid"></div></div></div><button id="themeFab" aria-label="Change theme" aria-expanded="false" aria-controls="themePopup"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 1.4-3.4 1.5 1.5 0 0 1 1.1-2.6H18a3 3 0 0 0 3-3c0-5-4-9-9-9Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/><circle cx="18" cy="11" r="1"/></svg></button></div><script type="module" src="./account.js"></script></body>
 </html>
