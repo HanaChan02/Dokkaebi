@@ -1,0 +1,29 @@
+.brand-mascot{width:39px;height:39px;object-fit:contain;object-position:center;flex:none}.d-icon{width:19px;height:19px;flex:none;vertical-align:middle}.d-nav-label{display:flex;flex-direction:column;gap:3px;line-height:1.15}.d-nav-label strong{font-size:13px;font-weight:650}.d-nav-label small{font-size:10px;color:var(--secondary);font-weight:400}.nav-item{min-height:47px;height:auto;padding-block:7px}.nav-item.active .d-nav-label small{color:var(--accent)}.sidebar-goals h2 .d-icon{width:16px;height:16px}.dokkaebi-art{display:flex;align-items:flex-end;justify-content:center;right:3%;width:39%;opacity:1}.dokkaebi-art img{width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 4px 8px #0002)}.hero-content{position:relative;z-index:1;max-width:59%}#rotatingTagline{min-height:2.7em;transition:opacity .22s ease;font-weight:600}#rotatingTagline.tag-fade{opacity:0}#themeFab img{width:43px;height:43px;object-fit:contain;border-radius:50%}.d-notice{position:fixed;bottom:88px;right:24px;max-width:min(340px,calc(100vw - 48px));background:var(--surface);color:var(--text);border:1px solid var(--edge);border-radius:14px;padding:12px;display:flex;align-items:center;gap:12px;box-shadow:0 8px 24px #0002;z-index:20}.d-notice[hidden]{display:none}.d-notice img{width:48px;height:48px;object-fit:contain}.focus-mode .d-notice{display:none}@media(max-width:650px){.hero-content{max-width:100%}.dokkaebi-art{display:none}}@media(prefers-reduced-motion:reduce){#rotatingTagline{transition:none}}
+
+/* V6.1 dashboard layout only; palette definitions remain untouched. */
+#dashboard .bottom-grid{grid-template-columns:1.15fr 1fr;align-items:start;gap:16px}
+#dashboard .bottom-grid>.panel{padding:16px;min-width:0}
+#dashboard .panel-heading{margin-bottom:12px}
+#dashboard .skill-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#dashboard .skill-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 9px;border:1px solid var(--edge);border-radius:11px;padding:10px;color:var(--text);min-width:0}
+#dashboard .skill-row .skill-info{min-width:0;display:grid;gap:3px}
+#dashboard .skill-row .skill-info small{line-height:1.35;white-space:normal}
+#dashboard .skill-row .skill-count{grid-column:2;grid-row:2;font-size:11px;justify-self:start}
+#dashboard .skill-row .row-arrow{grid-column:3;grid-row:1}
+#dashboard .skill-row:hover,#dashboard .quick-card:hover{background:var(--soft)}
+#dashboard .activity-panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#dashboard .activity-panel .panel-heading,#dashboard .quote-box{grid-column:1/-1;margin:0}
+#dashboard .quick-card{border:1px solid var(--edge);border-radius:11px;padding:10px;min-width:0;color:var(--text);align-items:flex-start;gap:8px}
+#dashboard .quick-card>span:nth-child(2){flex:1;min-width:0}
+#dashboard .quick-card small{line-height:1.4}
+#dashboard .quote-box{padding:12px 14px;display:grid;gap:5px}
+#dashboard .quote-box small{font-size:10px;letter-spacing:.08em}
+#dashboard .quote-box p{font-size:14px;font-style:normal;font-weight:700;color:var(--text);margin:0}
+#dashboard .quote-box div{font-size:12px;line-height:1.5;color:var(--secondary)}
+#dashboard .v4-panel .tool-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#dashboard .v4-panel .tool-grid .panel{padding:0;border:0;background:none;min-width:0}
+#dashboard .v4-panel .tool-grid .outline-btn{width:100%;min-height:44px;padding:9px 6px;white-space:normal}
+#dashboard .v4-panel .tool-grid h2,#dashboard .v4-panel .tool-grid p{display:none}
+#dashboard .v4-panel .section-heading{margin-bottom:10px}
+@media(max-width:1200px){#dashboard .bottom-grid{grid-template-columns:1fr} }
+@media(max-width:600px){#dashboard .v4-panel .tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#dashboard .skill-list,#dashboard .activity-panel{grid-template-columns:1fr}}

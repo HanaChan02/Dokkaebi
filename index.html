@@ -4,18 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#102a43">
-  <title>FluentPath — PTE Practice</title>
+  <title>Dokkaebi — PTE Practice</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./branding.css">
 </head>
 <body>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#dashboard" aria-label="FluentPath home">
-        <span class="brand-mark"><span></span><span></span><span></span></span>
-        <span>fluent<span class="brand-light">path</span></span>
+      <a class="brand" href="#dashboard" aria-label="Dokkaebi home">
+        <img class="brand-mascot" src="./mascot.webp" alt="">
+        <span>dokkaebi<span class="brand-light">.</span></span>
       </a>
       <div class="side-label">WORKSPACE</div>
       <nav class="nav">
@@ -49,8 +50,8 @@
           <div class="date-chip"><span>◷</span> <span id="today">Your study space</span></div>
         </div>
         <div class="hero-card">
-          <div class="hero-content"><span class="hero-kicker">PICK UP WHERE YOU LEFT OFF</span><h2>Your next score<br>starts <span>right here.</span></h2><p>Build confidence with focused practice and realistic mock tests.</p><button class="primary-btn" data-go="practice">Continue practicing <span>→</span></button></div>
-          <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-card card-back"><span class="mini-line"></span><span class="mini-line short"></span><span class="mini-chart"><i></i><i></i><i></i><i></i><i></i></span></div><div class="art-card card-front"><span class="art-check">✓</span><strong>You're improving</strong><small>One step at a time</small><div class="art-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="art-spark">✦</div><div class="art-dot"></div></div>
+          <div class="hero-content"><span class="hero-kicker">PICK UP WHERE YOU LEFT OFF</span><h2>A new scenario <span>awaits you!</span></h2><p id="rotatingTagline">Your guide through every scenario.</p><p>Build confidence with focused practice and realistic mock tests.</p><button class="primary-btn" data-go="practice">Continue practicing <span>→</span></button></div>
+          <div class="hero-art dokkaebi-art"><img src="./mascot.webp" alt="Friendly fluffy Dokkaebi mascot"></div>
         </div>
         <div class="panel countdown"><div><div class="eyebrow">YOUR NEXT MILESTONE</div><h2 id="countdown">Set your exam date</h2></div><button class="outline-btn" id="editGoals">Edit goals →</button></div><div class="section-heading"><div><h2>Your learning overview</h2><p>Sample statistics for this frontend preview.</p></div><button class="text-btn" data-go="progress">View progress <span>→</span></button></div>
         <div class="stats-grid">
@@ -60,15 +61,15 @@
           <article class="stat-card score-stat"><div class="stat-top"><span class="stat-icon blue">✧</span><span class="stat-caption">TARGET SCORE</span></div><div class="score-flex"><div class="stat-value"><span id="targetDisplay">79</span> <small>/ 90</small></div><div class="score-ring"><span id="targetPercent">88%</span></div></div><div class="stat-foot"><span class="muted">Your personal goal</span></div></article>
         </div>
         <div class="bottom-grid">
-          <div class="panel skills-panel"><div class="panel-heading"><div><h2>Practice by skill</h2><p>Choose a skill to focus on today.</p></div><button class="more-btn" aria-label="More options">•••</button></div><div class="skill-list">
-            <button class="skill-row" data-skill="Speaking"><span class="skill-symbol speaking">◖</span><span class="skill-info"><strong>Speaking</strong><small>Fluency & pronunciation</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
-            <button class="skill-row" data-skill="Writing"><span class="skill-symbol writing">✎</span><span class="skill-info"><strong>Writing</strong><small>Structure & vocabulary</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
-            <button class="skill-row" data-skill="Reading"><span class="skill-symbol reading">▤</span><span class="skill-info"><strong>Reading</strong><small>Comprehension & speed</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
-            <button class="skill-row" data-skill="Listening"><span class="skill-symbol listening">♫</span><span class="skill-info"><strong>Listening</strong><small>Focus & understanding</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
+          <div class="panel skills-panel"><div class="panel-heading"><div><h2>Practice by skill</h2><p>Build confidence, one skill at a time.</p></div><button class="more-btn" aria-label="More options">•••</button></div><div class="skill-list">
+            <button class="skill-row" data-skill="Speaking"><span class="skill-symbol speaking">◖</span><span class="skill-info"><strong>Speaking</strong><small>Fluency and pronunciation</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
+            <button class="skill-row" data-skill="Writing"><span class="skill-symbol writing">✎</span><span class="skill-info"><strong>Writing</strong><small>Clarity and vocabulary</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
+            <button class="skill-row" data-skill="Reading"><span class="skill-symbol reading">▤</span><span class="skill-info"><strong>Reading</strong><small>Understanding and speed</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
+            <button class="skill-row" data-skill="Listening"><span class="skill-symbol listening">♫</span><span class="skill-info"><strong>Listening</strong><small>Accuracy and comprehension</small></span><span class="skill-count">2 tasks</span><span class="row-arrow">↗</span></button>
           </div></div>
-          <div class="panel activity-panel"><div class="panel-heading"><div><h2>Quick start</h2><p>Jump into a focused session.</p></div></div><button class="quick-card" data-go="practice"><span class="quick-icon violet">✦</span><span><strong>Daily practice</strong><small>10–15 min · Mixed skills</small></span><span class="quick-arrow">→</span></button><button class="quick-card" data-go="mock"><span class="quick-icon peach">▤</span><span><strong>Full mock test</strong><small>Exam-style experience</small></span><span class="quick-arrow">→</span></button><div class="quote-box"><span>“</span><p>Consistency is more important than perfection.</p><small>YOUR DAILY REMINDER</small></div></div>
+          <div class="panel activity-panel"><div class="panel-heading"><div><h2>Quick start</h2><p>Choose a session that fits your day.</p></div></div><button class="quick-card" data-go="practice"><span class="quick-icon violet">✦</span><span><strong>Daily practice</strong><small>Short, focused exercises</small></span><span class="quick-arrow">→</span></button><button class="quick-card" data-go="mock"><span class="quick-icon peach">▤</span><span><strong>Full mock test</strong><small>Explore the exam format</small></span><span class="quick-arrow">→</span></button><div class="quote-box"><small>A NOTE FROM DOKKAEBI</small><p>Make one small improvement today.</p><div>Try a question, review your mistakes, and give it another go. Progress comes from practice, not perfection.</div></div></div>
         </div>
-        <footer>FluentPath is an independent study project and is not affiliated with Pearson.</footer>
+        <footer>Dokkaebi is an independent study project and is not affiliated with Pearson.</footer>
       </section>
 
       <section class="view" id="practice">
@@ -103,5 +104,5 @@
   <div class="toast" id="toast" role="status"></div>
   <div class="modal-backdrop" id="modal" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><span class="modal-symbol">✦</span><h2 id="modalTitle">Coming up next</h2><p id="modalText">This part of the practice experience is ready for content and scoring to be connected.</p><button class="primary-btn" id="modalOkay">Got it</button></div></div>
   <div id="themeDock"><div id="themePopup" hidden><div class="panel"><h2>Appearance</h2><div class="mode-picker"><button class="outline-btn" data-mode="light">☀ Light</button><button class="outline-btn" data-mode="dark">☾ Dark</button></div><div id="themes" class="theme-grid"></div></div></div><button id="themeFab" aria-label="Change theme" aria-expanded="false" aria-controls="themePopup"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 1.4-3.4 1.5 1.5 0 0 1 1.1-2.6H18a3 3 0 0 0 3-3c0-5-4-9-9-9Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/><circle cx="18" cy="11" r="1"/></svg></button></div><script src="./app.js"></script><script src="./upgrade.js"></script>
-<script src="./workspace.js"></script></body>
+<script src="./workspace.js"></script><script src="./branding.js"></script></body>
 </html>
