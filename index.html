@@ -30,7 +30,7 @@
         <div class="progress-track"><span style="width:60%"></span></div>
         <p>You're making good progress. Keep it up!</p>
       </div>
-      <div class="sidebar-bottom">
+      <div class="sidebar-goals"><form id="goals" class="panel goal-form"><h2>Study goals</h2><label>Target PTE score<input id="target" type="number" min="10" max="90" required></label><label>Exam date<input id="exam" type="date"></label><button class="primary-btn">Save goals</button></form><small id="goalStatus" role="status"></small></div><div class="sidebar-bottom">
         <div class="help-card"><div class="help-icon">✦</div><strong>Need a study plan?</strong><p>Build a routine that works for you.</p><button id="planBtn">Explore tips <span>→</span></button></div>
         <button class="profile-mini"><span class="avatar">G</span><span class="profile-name"><strong>Guest learner</strong><small>Guest mode</small></span><span class="dots">•••</span></button>
       </div>
@@ -40,7 +40,7 @@
       <header class="topbar">
         <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
         <div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Dashboard</strong></div>
-        <div class="top-actions"><button class="icon-button" title="Notifications">♧<i></i></button><span class="top-divider"></span><span class="avatar top-avatar">G</span></div>
+        <div class="top-actions"><button class="icon-button" title="Notifications">♧<i></i></button><span class="top-divider"></span><button type="button" class="avatar top-avatar" aria-label="Open profile" title="Profile">G</button></div>
       </header>
 
       <section class="view active" id="dashboard">
@@ -52,12 +52,12 @@
           <div class="hero-content"><span class="hero-kicker">PICK UP WHERE YOU LEFT OFF</span><h2>Your next score<br>starts <span>right here.</span></h2><p>Build confidence with focused practice and realistic mock tests.</p><button class="primary-btn" data-go="practice">Continue practicing <span>→</span></button></div>
           <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-card card-back"><span class="mini-line"></span><span class="mini-line short"></span><span class="mini-chart"><i></i><i></i><i></i><i></i><i></i></span></div><div class="art-card card-front"><span class="art-check">✓</span><strong>You're improving</strong><small>One step at a time</small><div class="art-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="art-spark">✦</div><div class="art-dot"></div></div>
         </div>
-        <div class="section-heading"><div><h2>Your learning overview</h2><p>Sample statistics for this frontend preview.</p></div><button class="text-btn" data-go="progress">View progress <span>→</span></button></div>
+        <div class="panel countdown"><div><div class="eyebrow">YOUR NEXT MILESTONE</div><h2 id="countdown">Set your exam date</h2></div><button class="outline-btn" id="editGoals">Edit goals →</button></div><div class="section-heading"><div><h2>Your learning overview</h2><p>Sample statistics for this frontend preview.</p></div><button class="text-btn" data-go="progress">View progress <span>→</span></button></div>
         <div class="stats-grid">
           <article class="stat-card"><div class="stat-top"><span class="stat-icon purple">◷</span><span class="stat-caption">THIS WEEK</span></div><div class="stat-value">3.0 <small>hrs</small></div><div class="stat-foot"><span class="positive">↑ 20%</span> <span>vs. last week</span></div><div class="tiny-bars"><i style="height:35%"></i><i style="height:58%"></i><i style="height:43%"></i><i style="height:75%"></i><i style="height:53%"></i><i style="height:88%"></i><i style="height:65%"></i></div></article>
           <article class="stat-card"><div class="stat-top"><span class="stat-icon mint">✓</span><span class="stat-caption">COMPLETED</span></div><div class="stat-value">12 <small>tasks</small></div><div class="stat-foot"><span class="muted">Practice activities</span></div><div class="stat-bottom-line"><span style="width:72%"></span></div></article>
           <article class="stat-card"><div class="stat-top"><span class="stat-icon amber">◎</span><span class="stat-caption">PRACTICE STREAK</span></div><div class="stat-value">4 <small>days</small></div><div class="stat-foot"><span class="positive">You're on a roll!</span></div><div class="streak-dots"><i class="done">M</i><i class="done">T</i><i class="done">W</i><i class="done">T</i><i>F</i><i>S</i><i>S</i></div></article>
-          <article class="stat-card score-stat"><div class="stat-top"><span class="stat-icon blue">✧</span><span class="stat-caption">TARGET SCORE</span></div><div class="score-flex"><div class="stat-value">79 <small>/ 90</small></div><div class="score-ring"><span>87%</span></div></div><div class="stat-foot"><span class="muted">Your personal goal</span></div></article>
+          <article class="stat-card score-stat"><div class="stat-top"><span class="stat-icon blue">✧</span><span class="stat-caption">TARGET SCORE</span></div><div class="score-flex"><div class="stat-value"><span id="targetDisplay">79</span> <small>/ 90</small></div><div class="score-ring"><span id="targetPercent">88%</span></div></div><div class="stat-foot"><span class="muted">Your personal goal</span></div></article>
         </div>
         <div class="bottom-grid">
           <div class="panel skills-panel"><div class="panel-heading"><div><h2>Practice by skill</h2><p>Choose a skill to focus on today.</p></div><button class="more-btn" aria-label="More options">•••</button></div><div class="skill-list">
@@ -102,6 +102,6 @@
   </div>
   <div class="toast" id="toast" role="status"></div>
   <div class="modal-backdrop" id="modal" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><span class="modal-symbol">✦</span><h2 id="modalTitle">Coming up next</h2><p id="modalText">This part of the practice experience is ready for content and scoring to be connected.</p><button class="primary-btn" id="modalOkay">Got it</button></div></div>
-  <script src="./app.js"></script>
-</body>
+  <div id="themeDock"><div id="themePopup" hidden><div class="panel"><h2>Appearance</h2><div class="mode-picker"><button class="outline-btn" data-mode="light">☀ Light</button><button class="outline-btn" data-mode="dark">☾ Dark</button></div><div id="themes" class="theme-grid"></div></div></div><button id="themeFab" aria-label="Change theme" aria-expanded="false" aria-controls="themePopup"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 1.4-3.4 1.5 1.5 0 0 1 1.1-2.6H18a3 3 0 0 0 3-3c0-5-4-9-9-9Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/><circle cx="18" cy="11" r="1"/></svg></button></div><script src="./app.js"></script><script src="./upgrade.js"></script>
+<script src="./workspace.js"></script></body>
 </html>

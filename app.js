@@ -53,3 +53,18 @@ syncView();
 document.querySelector(".profile-mini").addEventListener("click",()=>openModal("Guest profile","You are browsing as a guest. Google sign-in and personal profiles will be added in the next version."));
 document.querySelector(".icon-button").addEventListener("click",()=>openModal("Notifications","No notifications in this preview."));
 document.querySelector(".more-btn").addEventListener("click",()=>{showView("practice");setFilter("All");});
+const palettes = {lavender:['Lavender Dream','#7959d5','#b9a6f0'],ocean:['Ocean Mist','#287bc4','#8acde9'],matcha:['Matcha Garden','#527b49','#b6c99a'],peach:['Peach Blossom','#c66c57','#f3b5a0']};
+function readPref(key,fallback){try{return localStorage.getItem('fluent-'+key)||fallback}catch{return fallback}}
+function savePref(key,value){try{localStorage.setItem('fluent-'+key,value)}catch{}}
+let palette=readPref('palette','lavender'), mode=readPref('mode','light');
+if(!Object.hasOwn(palettes,palette))palette='lavender';if(!['light','dark'].includes(mode))mode='light';
+const themes=document.getElementById('themes');
+for(const [key,[name,a,b]] of Object.entries(palettes)){const button=document.createElement('button');button.type='button';button.className='theme-choice';button.dataset.palette=key;button.innerHTML=`<span class="swatches"><i style="background:${a}"></i><i style="background:${b}"></i></span><strong>${name}</strong>`;button.onclick=()=>{palette=key;applyTheme()};themes.append(button)}
+function applyTheme(){document.documentElement.dataset.palette=palette;document.documentElement.dataset.mode=mode;savePref('palette',palette);savePref('mode',mode);document.querySelectorAll('[data-palette],button[data-mode]').forEach(b=>{if(b.tagName==='BUTTON')b.setAttribute('aria-pressed',String(b.dataset.palette===palette||b.dataset.mode===mode))})}
+document.querySelectorAll('button[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;applyTheme()});applyTheme();
+const target=document.getElementById('target'),exam=document.getElementById('exam');target.value=readPref('target','79');exam.value=readPref('exam','');
+function renderGoals(){const score=Number(target.value);document.getElementById('targetDisplay').textContent=score;const pct=Math.round(score/90*100);document.getElementById('targetPercent').textContent=pct+'%';document.querySelector('.score-ring').style.background=`conic-gradient(var(--accent) ${pct}%,var(--soft) 0)`;const now=new Date();const days=exam.value?Math.round((Date.parse(exam.value)-Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()))/86400000):null;document.getElementById('countdown').textContent=days===null?'Set your exam date':days<0?'Your exam date has passed':days===0?'Exam day is here!':`${days} days until your exam`}
+document.getElementById('goals').onsubmit=e=>{e.preventDefault();savePref('target',target.value);savePref('exam',exam.value);renderGoals();document.getElementById("goalStatus").textContent="Goals saved ✓"};renderGoals();
+
+ document.querySelector(".top-avatar").onclick=()=>document.querySelector(".profile-mini").click();
+ document.getElementById("editGoals").onclick=()=>{sidebar.classList.add("open");target.focus();target.scrollIntoView({block:"nearest"});};

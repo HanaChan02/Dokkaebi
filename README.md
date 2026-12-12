@@ -1,16 +1,7 @@
-# FluentPath — PTE Practice
+# FluentPath V3
+Upload all seven files to the existing GitHub Pages repository root. No build required.
+Theme menu: bottom right. Progress: click skill slices or legend. Practice: log externally completed tasks. Study plans: local rule-based suggestions. Mock cards: format checklists only. No question bank, official scoring, authentication or AI backend. Dashboard time/streak remain illustrative. PTE Academic format reference: https://www.pearsonpte.com/pte-academic/test-format/
 
-Static frontend preview. No build or dependencies required.
+V4: theme-aware native controls, local notebook, activity heatmap, achievements, focus timer and microphone studio. Microphone requires HTTPS and permission. Recordings are temporary. Mock tests remain format previews.
 
-## Deploy on GitHub Pages
-1. Create a public repository or use your existing repository.
-2. Upload index.html, styles.css, app.js, .nojekyll and .gitattributes to the root of the main branch.
-3. Open Settings > Pages. Choose Deploy from a branch, main, / (root), then Save.
-4. Check Actions for the Pages deployment. Once successful, Settings > Pages shows Visit site.
-5. Default URL: https://USERNAME.github.io/REPOSITORY/
-
-## Local preview
-Open index.html in a browser, or run `python -m http.server 8000` in this directory and open http://localhost:8000.
-
-## Scope
-Navigation, filters and preview dialogs work without a backend. Statistics are sample data. Google login, actual questions, scoring and persistent progress are not implemented.
+V5: sidebar study goals, clickable top profile, palette icon, semantic theme tokens and honest empty charts. Upload all files to the existing repository root. Existing local storage keys are preserved. Google authentication and scored exams remain unimplemented.
